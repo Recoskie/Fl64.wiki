@@ -1,111 +1,111 @@
 FL64 Basic functions and reference.
 
-1. ### Adds the following to double precision numbers:
-    1. Numbers have a **length**
+1. Adds the following to double precision numbers:
+    1. # Numbers have a **length**
         >
         > ```javascript
         > var MyNum = 7;
         > alert( MyNum.length + "" );
         > ```
         >
-        > The inital length of all numbers is 0.
+        > The initial length of all numbers is 0.
         >
-    2. Method **num.split()**
-        > #### num.split()
-        >> ##### Takes a whole part out of the number.
-        >> ##### Adds one to the number length.
-        >> ##### Return number minus the part taken out of the number.
+    2. # Method **num.split()**
+        > num.split()
+        >> Takes a whole part out of the number.
+        >> Adds one to the number length.
+        >> Return number minus the part taken out of the number.
         >
-        > #### num.split( a, b )
-        >> ##### Takes selected "a" part out of the number. With selected scale size "b".
-        >> ##### Adds one to the number length.
-        >> ##### Return number minus the part taken out of the number.
+        > num.split( a, b )
+        >> Takes selected "a" part out of the number. With selected scale size "b".
+        >> Adds one to the number length.
+        >> Return number minus the part taken out of the number.
         >
-     3. Method **num.Trans( x, A, B )**
-        > ##### Number is split into whole parts till x.
-        > ##### Then your functions A, and B are used to calculate the split into A by B parts there after.
-        > ##### Number value should be 0 if A, and B line up perfect per part.
-     4. Method **num.splitAll()**
-        > ##### Splits the number into the next whole part till value is 0
-        > ##### length is number of parts till value is 0.
-        > ##### Number value should be 0.
-     5. Method **num.limit( ac )**
-        > ##### The default limit is the last binary digit. Which is 1/(2^52).
-        > ##### Chaining this affects the number of parts a number can be split into before 0.
-     6. Method **num.toString()** Enhanced:
-        > #### num.toString( true )
-           >> #### Displays all parts the number has been split into. In A, B with the remaining value on the last line.
+     3. # Method **num.Trans( x, A, B )**
+        > Number is split into whole parts till x.
+        > Then your functions A, and B are used to calculate the split into A by B parts there after.
+        > Number value should be 0 if A, and B line up perfect per part.
+     4. # Method **num.splitAll()**
+        > Splits the number into the next whole part till value is 0
+        > length is number of parts till value is 0.
+        > Number value should be 0.
+     5. # Method **num.limit( ac )**
+        > The default limit is the last binary digit. Which is 1/(2^52).
+        > Chaining this affects the number of parts a number can be split into before 0.
+     6. # Method **num.toString()** Enhanced:
+        > num.toString( true )
+           >> Displays all parts the number has been split into. In A, B with the remaining value on the last line.
         >
-        > #### num.toString( base )
-           >> ##### Display value in base 2 through 36.
+        > num.toString( base )
+           >> Display value in base 2 through 36.
         >
-        > #### num.toString( base, true )
-           >> ##### If true then display the float value past round off point in bases 2 through 36.
+        > num.toString( base, true )
+           >> If true then display the float value past round off point in bases 2 through 36.
            >> The exact value of the number PI as an double precision number in decimal (base 10) is 3.141592653589793115997963468544185161590576171875, but is rounded off at 3.141592653589793.
         >
-        > #### num.toString()
-           >> ##### Double precision number to decimal string.
-      7. Method **parseFloat()** Enhanced:
-         > #### parseFloat( str, base )
-            >> ##### Convert string base 2 through 36 to an float value.
+        > num.toString()
+           >> Double precision number to decimal string.
+      7. # Method **parseFloat()** Enhanced:
+         > parseFloat( str, base )
+            >> Convert string base 2 through 36 to an float value.
          >
-         > #### parseFloat( str )
-            >> ##### Converts decimal string to double precision number.
-      8. Method **num.remove( el )**
-         > ##### Remove a A by B part from the number.
-         > ##### Returns the changed number value.
-      9. Method **num.setA( el, val )**
-         > ##### Change value taken out of the number. At a particular part.
-         > ##### Returns the changed number value.
-      10. Method **num.setB( el, val )**
-          > ##### Change the scale going to the next part.
-          > ##### Returns the changed number value.
-      11. Method **num.calc()**
-          > #### num.calc()
-             >> ##### Add all parts back to a number.
-             >> ##### Returns a new added up number.
+         > parseFloat( str )
+            >> Converts decimal string to double precision number.
+      8. # Method **num.remove( el )**
+         > Remove a A by B part from the number.
+         > Returns the changed number value.
+      9. # Method **num.setA( el, val )**
+         > Change value taken out of the number. At a particular part.
+         > Returns the changed number value.
+      10. # Method **num.setB( el, val )**
+          > Change the scale going to the next part.
+          > Returns the changed number value.
+      11. # Method **num.calc()**
+          > num.calc()
+             >> Add all parts back to a number.
+             >> Returns a new added up number.
           >
-          > #### num.calc( start, end )
-             >> ##### Add selected parts back to A number.
-             >> ##### Returns a new added up number.
-      12. Method **num.calcF()**
-          > #### num.calcF()
-             >> ##### Add all parts back to a fraction.
-             >> ##### Returns Fraction.
+          > num.calc( start, end )
+             >> Add selected parts back to A number.
+             >> Returns a new added up number.
+      12. # Method **num.calcF()**
+          > num.calcF()
+             >> Add all parts back to a fraction.
+             >> Returns Fraction.
           >
-          > #### num.calc( start, end )
-             >> ##### Add selected parts to a fraction.
-             >> ##### Returns Fraction. 
-      13. Method **num.getFract()**
-          > #### Split number to all parts add to fraction.
-          > #### Using **num.limit( ac )** changes the end point.
-          > #### Returns number as an Fraction data type.
-      14. Method **num.avgFract()**
-          > #### Returns number as best matching parts to a fraction.
-          > #### Using **num.limit( ac )** changes the end point.
-          > #### Returns number as an Fraction data type.
-      15. Method **num.err()**
-          > ##### Error correction for double precision numbers.
-          > ##### Returns error corected number.
-      16. Methods **num.bitLsh( shift )**, **num.bitRsh( shift )**.
-          > ##### Right shift, and left shift double precision numbers in memory.
-          > ##### Return number as an bitNumber.
-      17. Methods **num1.bitOr( num2 )**, **num1.bitAnd( num2 )**, **num1.bitXor( num2 )**, **num1.bitNot()**.
-          > ##### Do 64 bitwise using all 64 bits of both double precision numbers in memory.
-          > ##### Return number as an bitNumber.
-      18. Method **num.bits()**.
-          > ##### Return number as an bitNumber.
-      19. Method **num.toPattern()**
-          > #### num.toPattern().
-             >> ##### Converts the bits in the mantissa to an pattern data type.
+          > num.calc( start, end )
+             >> Add selected parts to a fraction.
+             >> Returns Fraction. 
+      13. # Method **num.getFract()**
+          > Split number to all parts add to fraction.
+          > Using **num.limit( ac )** changes the end point.
+          > Returns number as an Fraction data type.
+      14. # Method **num.avgFract()**
+          > Returns number as best matching parts to a fraction.
+          > Using **num.limit( ac )** changes the end point.
+          > Returns number as an Fraction data type.
+      15. # Method **num.err()**
+          > Error correction for double precision numbers.
+          > Returns error corected number.
+      16. # Methods **num.bitLsh( shift )**, **num.bitRsh( shift )**.
+          > Right shift, and left shift double precision numbers in memory.
+          > Return number as an bitNumber.
+      17. # Methods **num1.bitOr( num2 )**, **num1.bitAnd( num2 )**, **num1.bitXor( num2 )**, **num1.bitNot()**.
+          > Do 64 bitwise using all 64 bits of both double precision numbers in memory.
+          > Return number as an bitNumber.
+      18. # Method **num.bits()**.
+          > Return number as an bitNumber.
+      19. # Method **num.toPattern()**
+          > num.toPattern().
+             >> Converts the bits in the mantissa to a pattern data type.
           >
-          > #### num.toPattern( base ).
-             >> ##### Converts the bits in the mantissa to an different base then pattern data type.
+          > # num.toPattern( base ).
+             >> Converts the bits in the mantissa to a different base then pattern data type.
 
 ------------------------------------------------------------------------------
 
 2. ### Bit Number Data type.
-    1. Bit Numbers act as an regular number with three new properties **num.sing**, **num.exp**, **num.mantissa** which can be manipulated, or read.
+    1. Bit Numbers act as a regular number with three new properties **num.sing**, **num.exp**, **num.mantissa** which can be manipulated, or read.
        ```javascript
        var num = ( 3.14 ).bits();
         
@@ -145,7 +145,7 @@ FL64 Basic functions and reference.
         
        alert( "Exponet = " + num.bitLsh(1).exp + "" ); //Or do "bitLsh()" gives "bitNumber".
        ```
-    3. Method **parseNumber( str, base )**:
+    3. # Method **parseNumber( str, base )**:
         > ```javascript
         > //The number PI in IEEE-754 double precision binary format.
         >
@@ -222,7 +222,7 @@ FL64 Basic functions and reference.
 
        alert( f1 );  //The Number "718.0411764705882" is displayed.
        ```
-    3. Method **Fract.divP()**:
+    3. # Method **Fract.divP()**:
         > Divides the fraction in select number base 2 through 36 returns the periodic Pattern part.<br />
         For Example 1÷7 = 0.142857142857 in which the recurring digits "142857" repeat over and over to infinity.<br />
         However 1÷7 divides evenly in (base 7), but not out of per 10 digits.<br />
@@ -235,12 +235,12 @@ FL64 Basic functions and reference.
         >
         > alert( Pat ); //The repeating pattern in decimal is "142857∞".
         > ```
-    4. Method **Fract.Reduce()**:
+    4. # Method **Fract.Reduce()**:
         > Reduce fraction to lowest possible whole value. <br />
         Returns Fraction data type.
-    5. Method **Fract.toString()**:
+    5. # Method **Fract.toString()**:
         > Returns an string of the fraction as a proper fraction.
-    6. Method **Fract.toString( op )**:
+    6. # Method **Fract.toString( op )**:
         > Returns an string of the fraction as script code combined with any operator such as comparison, or logic/arithmetic, or math operator. <br />
         Main use is self building code that then can be compiled using **eval()**.
         > ```javascript
@@ -279,13 +279,13 @@ FL64 Basic functions and reference.
         > alert( x + " = " + MyFunc( x ) + "" );
         > ```
         > Note if one wants to you can create an array of random functions with this and link them together. <br />
-        Or one can combine this with an algorithm to generate an function based on an data set.
+        Or one can combine this with an algorithm to generate a function based on an data set.
         
 ------------------------------------------------------------------------------
 
 4. ### Recurring Pattern Data type.
      1. The recurring pattern data type is for fractions that do not divide by number base properly.<br />
-     For example 1÷7 in decimal can not divide producing recurring digits "142857".<br />
+     For example, 1÷7 in decimal can not divide, producing recurring digits "142857".<br />
      
         ```javascript
         var Pat = new Pattern( "142857", 10 );
@@ -318,12 +318,12 @@ FL64 Basic functions and reference.
 
         alert( "Value = " + (Fract + 0).toString(2) ); //Displays "0.001001001001001001001001001001001001001001001001001001" In which digits "001∞" repeats.
         ```
-      2. Method **Pat.getFract()**:
+      2. # Method **Pat.getFract()**:
           > Returns the fraction that produces the repeating pattern.
-      3. Method **Pat.avgFract()**:
+      3. # Method **Pat.avgFract()**:
           > Returns the fraction that produces the best matching repeating pattern within the digits.<br /><br />
           Note it is possible to use this as an high performance alternative to finding the best matching rescuing pattern in data.
-      4. Method **Pat.toFract( num )**:
+      4. # Method **Pat.toFract( num )**:
           > Removes the pattern component of an float number then compute the Fraction.
           > ```javascript
           > var Pat = new Pattern( "142857", 10 ); //The Pattern of "1÷7".
@@ -332,7 +332,7 @@ FL64 Basic functions and reference.
           >
           > alert( Pat.toFract( num ) ); //Gives the fraction "3÷7".
           > ```
-      5. Method **Pat.toString()**:
+      5. # Method **Pat.toString()**:
           > The infinite repeating pattern to an string.
           
 ------------------------------------------------------------------------------
