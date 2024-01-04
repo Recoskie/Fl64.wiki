@@ -26,9 +26,7 @@ FL64 Basic functions and reference.
         > Then your functions A, and B are used to calculate the split into A by B parts there after.
         > Number value should be 0 if A, and B line up perfect per part.
      4. # Method **num.splitAll()**
-        > Splits the number into the next whole part till value is 0
-        > length is number of parts till value is 0.
-        > Number value should be 0.
+        > Splits the number into the next whole part till value is 0.
      5. # Method **num.limit( ac )**
         > The default limit is the last binary digit. Which is 1/(2^52).
         > Chaining this affects the number of parts a number can be split into before 0.
